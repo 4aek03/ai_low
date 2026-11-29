@@ -1,0 +1,30 @@
+# личные данные — не публикуются
+webui/data/chats.json
+webui/data/settings.json
+
+# логи
+logs/*.log
+logs/*.log.*
+logs/*.pid
+
+# временное и системное
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+
+# окружения (в проекте их нет, но на всякий случай)
+node_modules/
+.venv/
+__pycache__/
+
+# локальные копии отладки
+*.bak
+*.local
+
+# личное окружение и скриншоты рабочего стола
+docs/screenshots/
+
+# архив старого проекта (оставлен локально, в публичный репозиторий не входит)
+dev/
+webui/data/models.local.json
