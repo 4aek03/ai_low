@@ -1,5 +1,9 @@
 # ai_low — локальный AI-стек (ComfyUI + Ollama + чат)
 
+> **EN:** A local, offline assistant: chat and image generation in a single window.
+> Built with ComfyUI + Ollama, tuned for a laptop with a 4 GB NVIDIA GPU. Includes
+> a "capsule" of notes about Pascal / PyTorch / low-VRAM pitfalls.
+
 Всё работает на этом компьютере и без интернета: локальные модели отвечают текстом и
 понимают фотографии, ComfyUI рисует картинки (Stable Diffusion 1.5 / SDXL).
 Запросы никуда не уходят — Ollama и ComfyUI слушают только `127.0.0.1`.
